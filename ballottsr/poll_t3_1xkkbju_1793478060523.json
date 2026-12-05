@@ -1,0 +1,62 @@
+{
+  "poll": {
+    "id": "poll_t3_1xkkbju_1793478060523",
+    "title": "Who will polls overestimate?",
+    "method": "fptp",
+    "status": "open",
+    "createdBy": "PickleArtGeek",
+    "official": false
+  },
+  "tables": [
+    {
+      "name": "Overall Results",
+      "rows": [
+        [
+          "Option",
+          "Votes",
+          "Vote Share %",
+          "Winner"
+        ],
+        [
+          "Overestimate Democrats by 5 or more",
+          0,
+          0,
+          ""
+        ],
+        [
+          "Overestimate Democrats by 2 or more",
+          0,
+          0,
+          ""
+        ],
+        [
+          "No systemic polling error",
+          0,
+          0,
+          ""
+        ],
+        [
+          "Overestimate Republicans by 2 or more",
+          0,
+          0,
+          ""
+        ],
+        [
+          "Overestimate Republicans by 5 or more",
+          0,
+          0,
+          ""
+        ],
+        [],
+        [
+          "Total ballots cast",
+          0
+        ],
+        [
+          "Method",
+          "FPTP"
+        ]
+      ]
+    }
+  ]
+}
