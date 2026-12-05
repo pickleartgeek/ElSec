@@ -1,0 +1,130 @@
+{
+  "poll": {
+    "id": "poll_t3_1xdh8jo_1792769780435",
+    "title": "Official Class 1 Election + Ballot Propositions",
+    "method": "fptp",
+    "status": "open",
+    "createdBy": "PickleArtGeek",
+    "official": true
+  },
+  "tables": [
+    {
+      "name": "Overall Results",
+      "rows": [
+        [
+          "Option",
+          "Votes",
+          "Vote Share %",
+          "Winner"
+        ],
+        [
+          "u/One-Community-3753(New Democrats of TSR,The Spinner Party)",
+          0,
+          0,
+          ""
+        ],
+        [
+          "u/Disguised_VW_Beetle",
+          0,
+          0,
+          ""
+        ],
+        [],
+        [
+          "Total ballots cast",
+          0
+        ],
+        [
+          "Method",
+          "FPTP"
+        ]
+      ]
+    },
+    {
+      "name": "Propositions",
+      "rows": [
+        [
+          "Proposition",
+          "Name",
+          "Author",
+          "Choice",
+          "Votes",
+          "Vote %",
+          "Total Votes"
+        ],
+        [
+          "59",
+          "Better Elections Act (A Third Time) (BEAATA)",
+          "u/Represetative-Fee65",
+          "Yes",
+          0,
+          0,
+          0
+        ],
+        [
+          "59",
+          "Better Elections Act (A Third Time) (BEAATA)",
+          "u/Represetative-Fee65",
+          "No",
+          0,
+          0,
+          0
+        ],
+        [
+          "60",
+          "Elected Council Supremacy Amendment",
+          "u/practicalpurpose",
+          "Yes",
+          0,
+          0,
+          0
+        ],
+        [
+          "60",
+          "Elected Council Supremacy Amendment",
+          "u/practicalpurpose",
+          "No",
+          0,
+          0,
+          0
+        ],
+        [
+          "61",
+          "Elections Secretary Conclave Amendment",
+          "u/practicalpurpose",
+          "Yes",
+          0,
+          0,
+          0
+        ],
+        [
+          "61",
+          "Elections Secretary Conclave Amendment",
+          "u/practicalpurpose",
+          "No",
+          0,
+          0,
+          0
+        ],
+        [
+          "63",
+          "Ron Paul Recognition Act",
+          "u/practicalpurpose",
+          "Yes",
+          0,
+          0,
+          0
+        ],
+        [
+          "63",
+          "Ron Paul Recognition Act",
+          "u/practicalpurpose",
+          "No",
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  ]
+}
