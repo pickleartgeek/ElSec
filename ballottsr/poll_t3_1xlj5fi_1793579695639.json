@@ -1,0 +1,187 @@
+{
+  "poll": {
+    "id": "poll_t3_1xlj5fi_1793579695639",
+    "title": "TSR Party Alignment",
+    "method": "fptp",
+    "status": "open",
+    "createdBy": "Impressive_Plant4418",
+    "official": false
+  },
+  "tables": [
+    {
+      "name": "Overall Results",
+      "rows": [
+        [
+          "Option",
+          "Votes",
+          "Vote Share %",
+          "Winner"
+        ],
+        [
+          "The Spinner Party (TSP)",
+          3,
+          27.27,
+          ""
+        ],
+        [
+          "Union of the Democratic Center",
+          2,
+          18.18,
+          ""
+        ],
+        [
+          "People's Party of the Spinroom (PPS)",
+          2,
+          18.18,
+          ""
+        ],
+        [
+          "New Democrats of the Spinroom (NDTSR)",
+          1,
+          9.09,
+          ""
+        ],
+        [
+          "Unaffiliated",
+          3,
+          27.27,
+          ""
+        ],
+        [],
+        [
+          "Total ballots cast",
+          11
+        ],
+        [
+          "Method",
+          "FPTP"
+        ]
+      ]
+    },
+    {
+      "name": "By Group",
+      "rows": [
+        [
+          "Group",
+          "Ballots Cast",
+          "The Spinner Party (TSP) Votes",
+          "The Spinner Party (TSP) %",
+          "Union of the Democratic Center Votes",
+          "Union of the Democratic Center %",
+          "People's Party of the Spinroom (PPS) Votes",
+          "People's Party of the Spinroom (PPS) %",
+          "New Democrats of the Spinroom (NDTSR) Votes",
+          "New Democrats of the Spinroom (NDTSR) %",
+          "Unaffiliated Votes",
+          "Unaffiliated %",
+          "Winner"
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          100,
+          0,
+          0,
+          0,
+          0,
+          "People's Party of the Spinroom (PPS)"
+        ],
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          100,
+          0,
+          0,
+          0,
+          0,
+          "People's Party of the Spinroom (PPS)"
+        ],
+        [
+          5,
+          3,
+          1,
+          33.33,
+          1,
+          33.33,
+          0,
+          0,
+          0,
+          0,
+          1,
+          33.33,
+          ""
+        ],
+        [
+          6,
+          1,
+          1,
+          100,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          "The Spinner Party (TSP)"
+        ],
+        [
+          7,
+          2,
+          1,
+          50,
+          0,
+          0,
+          0,
+          0,
+          1,
+          50,
+          0,
+          0,
+          ""
+        ],
+        [
+          8,
+          2,
+          0,
+          0,
+          1,
+          50,
+          0,
+          0,
+          0,
+          0,
+          1,
+          50,
+          ""
+        ],
+        [
+          9,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          100,
+          "Unaffiliated"
+        ]
+      ]
+    }
+  ]
+}
