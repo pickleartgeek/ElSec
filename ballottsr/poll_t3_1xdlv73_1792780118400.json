@@ -1,0 +1,132 @@
+{
+  "poll": {
+    "id": "poll_t3_1xdlv73_1792780118400",
+    "title": "Which person would you prefer be Prime Minister?",
+    "method": "rcv",
+    "status": "open",
+    "createdBy": "wiptes167",
+    "official": false
+  },
+  "tables": [
+    {
+      "name": "Overall Results",
+      "rows": [
+        [
+          "Option",
+          "Votes",
+          "Vote Share %",
+          "Winner"
+        ],
+        [
+          "wiptes167 (incumbent)",
+          2,
+          16.67,
+          ""
+        ],
+        [
+          "A different UDC Member of Mod Council",
+          5,
+          41.67,
+          "Winner"
+        ],
+        [
+          "A TSP Member of Mod Council",
+          5,
+          41.67,
+          ""
+        ],
+        [],
+        [
+          "Total ballots cast",
+          12
+        ],
+        [
+          "Method",
+          "RCV"
+        ]
+      ]
+    },
+    {
+      "name": "By Group",
+      "rows": [
+        [
+          "Group",
+          "Ballots Cast",
+          "wiptes167 (incumbent) Votes",
+          "wiptes167 (incumbent) %",
+          "A different UDC Member of Mod Council Votes",
+          "A different UDC Member of Mod Council %",
+          "A TSP Member of Mod Council Votes",
+          "A TSP Member of Mod Council %",
+          "Winner"
+        ],
+        [
+          2,
+          1,
+          0,
+          0,
+          1,
+          100,
+          0,
+          0,
+          "A different UDC Member of Mod Council"
+        ],
+        [
+          4,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          100,
+          "A TSP Member of Mod Council"
+        ],
+        [
+          5,
+          4,
+          0,
+          0,
+          3,
+          75,
+          1,
+          25,
+          "A different UDC Member of Mod Council"
+        ],
+        [
+          6,
+          2,
+          0,
+          0,
+          1,
+          50,
+          1,
+          50,
+          ""
+        ],
+        [
+          7,
+          3,
+          0,
+          0,
+          1,
+          33.33,
+          2,
+          66.67,
+          "A TSP Member of Mod Council"
+        ],
+        [
+          8,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          ""
+        ]
+      ]
+    }
+  ]
+}
