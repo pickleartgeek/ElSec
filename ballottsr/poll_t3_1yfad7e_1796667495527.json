@@ -1,0 +1,147 @@
+{
+  "poll": {
+    "id": "poll_t3_1yfad7e_1796667495527",
+    "title": "Which Party Caucus Do You Align With?",
+    "method": "star",
+    "status": "open",
+    "createdBy": "PickleArtGeek",
+    "official": false
+  },
+  "tables": [
+    {
+      "name": "Overall Results",
+      "rows": [
+        [
+          "Option",
+          "Total Stars",
+          "Share of Max Stars %",
+          "Winner"
+        ],
+        [
+          "Progressive Democrats",
+          10,
+          100,
+          ""
+        ],
+        [
+          "Mainstream Democrats",
+          7,
+          70,
+          ""
+        ],
+        [
+          "Moderate / Blue Dog Democrats",
+          6,
+          60,
+          ""
+        ],
+        [
+          "MAGA Republicans",
+          1,
+          10,
+          ""
+        ],
+        [
+          "Mainstream Republicans",
+          1,
+          10,
+          ""
+        ],
+        [
+          "Libertarian-leaning Republicans",
+          2,
+          20,
+          ""
+        ],
+        [
+          "Green Party",
+          3,
+          30,
+          ""
+        ],
+        [
+          "Green Progressives",
+          8,
+          80,
+          ""
+        ],
+        [
+          "Libertarian Party",
+          4,
+          40,
+          ""
+        ],
+        [
+          "Independent / No Caucus",
+          4,
+          40,
+          ""
+        ],
+        [],
+        [
+          "Total ballots cast",
+          2
+        ],
+        [
+          "Method",
+          "STAR"
+        ]
+      ]
+    },
+    {
+      "name": "By Group",
+      "rows": [
+        [
+          "Group",
+          "Ballots Cast",
+          "Progressive Democrats Votes",
+          "Progressive Democrats %",
+          "Mainstream Democrats Votes",
+          "Mainstream Democrats %",
+          "Moderate / Blue Dog Democrats Votes",
+          "Moderate / Blue Dog Democrats %",
+          "MAGA Republicans Votes",
+          "MAGA Republicans %",
+          "Mainstream Republicans Votes",
+          "Mainstream Republicans %",
+          "Libertarian-leaning Republicans Votes",
+          "Libertarian-leaning Republicans %",
+          "Green Party Votes",
+          "Green Party %",
+          "Green Progressives Votes",
+          "Green Progressives %",
+          "Libertarian Party Votes",
+          "Libertarian Party %",
+          "Independent / No Caucus Votes",
+          "Independent / No Caucus %",
+          "Winner"
+        ],
+        [
+          6,
+          2,
+          2,
+          100,
+          1,
+          70,
+          1,
+          60,
+          0,
+          10,
+          0,
+          10,
+          0,
+          20,
+          1,
+          30,
+          2,
+          80,
+          1,
+          40,
+          1,
+          40,
+          "Progressive Democrats"
+        ]
+      ]
+    }
+  ]
+}
