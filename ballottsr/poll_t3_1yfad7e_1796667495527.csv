@@ -1,19 +1,23 @@
 Overall Results
 Option,Total Stars,Share of Max Stars %,Winner
-Progressive Democrats,10,100,
-Mainstream Democrats,7,70,
-Moderate / Blue Dog Democrats,6,60,
-MAGA Republicans,1,10,
-Mainstream Republicans,1,10,
-Libertarian-leaning Republicans,2,20,
-Green Party,3,30,
-Green Progressives,8,80,
-Libertarian Party,4,40,
-Independent / No Caucus,4,40,
+Progressive Democrats,24,80,
+Mainstream Democrats,19,63.33,
+Moderate / Blue Dog Democrats,19,63.33,
+MAGA Republicans,4,13.33,
+Mainstream Republicans,8,26.67,
+Libertarian-leaning Republicans,8,26.67,
+Green Party,10,33.33,
+Green Progressives,16,53.33,
+Libertarian Party,9,30,
+Independent / No Caucus,17,56.67,
 
-Total ballots cast,2
+Total ballots cast,6
 Method,STAR
 
 By Group
 Group,Ballots Cast,Progressive Democrats Votes,Progressive Democrats %,Mainstream Democrats Votes,Mainstream Democrats %,Moderate / Blue Dog Democrats Votes,Moderate / Blue Dog Democrats %,MAGA Republicans Votes,MAGA Republicans %,Mainstream Republicans Votes,Mainstream Republicans %,Libertarian-leaning Republicans Votes,Libertarian-leaning Republicans %,Green Party Votes,Green Party %,Green Progressives Votes,Green Progressives %,Libertarian Party Votes,Libertarian Party %,Independent / No Caucus Votes,Independent / No Caucus %,Winner
+5,1,1,80,1,60,1,60,0,0,0,40,1,60,1,60,1,60,0,40,1,60,
 6,2,2,100,1,70,1,60,0,10,0,10,0,20,1,30,2,80,1,40,1,40,Progressive Democrats
+7,1,1,100,1,60,0,40,0,0,0,0,0,0,1,60,1,80,0,0,1,60,Progressive Democrats
+8,1,1,60,0,40,1,60,0,40,1,60,0,20,0,0,0,0,0,0,1,60,
+9,1,0,40,1,80,1,100,0,20,0,40,0,40,0,20,0,20,1,60,1,80,
