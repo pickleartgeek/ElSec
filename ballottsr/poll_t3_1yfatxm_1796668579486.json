@@ -31,8 +31,8 @@
         ],
         [
           "u/iowa-orangejuice — Unaffiliated",
-          1,
-          50,
+          2,
+          33.33,
           ""
         ],
         [
@@ -43,7 +43,7 @@
         ],
         [
           "u/Filipinowonderer2442 — The Spinner Party",
-          1,
+          3,
           50,
           ""
         ],
@@ -55,14 +55,14 @@
         ],
         [
           "u/Max_flares — Montana Independence Party",
-          0,
-          0,
+          1,
+          16.67,
           ""
         ],
         [],
         [
           "Total ballots cast",
-          2
+          6
         ],
         [
           "Method",
@@ -93,14 +93,12 @@
           "Winner"
         ],
         [
-          5,
+          4,
           1,
           0,
           0,
           0,
           0,
-          1,
-          100,
           0,
           0,
           0,
@@ -109,10 +107,31 @@
           0,
           0,
           0,
-          "u/iowa-orangejuice — Unaffiliated"
+          0,
+          0,
+          ""
         ],
         [
-          7,
+          5,
+          2,
+          0,
+          0,
+          0,
+          0,
+          1,
+          50,
+          0,
+          0,
+          1,
+          50,
+          0,
+          0,
+          0,
+          0,
+          ""
+        ],
+        [
+          6,
           1,
           0,
           0,
@@ -129,6 +148,25 @@
           0,
           0,
           "u/Filipinowonderer2442 — The Spinner Party"
+        ],
+        [
+          7,
+          2,
+          0,
+          0,
+          0,
+          0,
+          1,
+          50,
+          0,
+          0,
+          1,
+          50,
+          0,
+          0,
+          0,
+          0,
+          ""
         ]
       ]
     }
