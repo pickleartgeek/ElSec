@@ -1,0 +1,45 @@
+
+name: Rebuild BallotTSR Index
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'ElSec/ballottsr/polls/**'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ballottsr-index
+  cancel-in-progress: false
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Generate index
+        run: node tools/generate-index.js
+
+      - name: Commit updated index
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add y/ballottsr/index.json
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Automated BallotTSR index update"
+            git push
+          else
+            echo "Index already up to date."
+          fi
