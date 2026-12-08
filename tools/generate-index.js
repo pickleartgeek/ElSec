@@ -22,8 +22,13 @@ function main() {
 
   for (const filename of files) {
     const filepath = path.join(POLLS_DIR, filename);
-    const poll = JSON.parse(fs.readFileSync(filepath, 'utf8'));
+    const raw = JSON.parse(fs.readFileSync(filepath, 'utf8'));
+const poll = raw.poll || raw;
 
+if (!Number.isFinite(poll.createdAt)) {
+  const match = poll.id?.match(/_(\d{13})$/);
+  if (match) poll.createdAt = Number(match[1]);
+}
     if (
       !poll.id ||
       !poll.title ||
