@@ -51,7 +51,7 @@ if (!Number.isFinite(poll.createdAt)) {
       status: poll.status,
       createdAt: poll.createdAt,
       method: poll.method,
-      isOfficialElection: !!poll.isOfficialElection,
+      isOfficialElection: !!(poll.isOfficialElection ?? poll.official),
       resultsEmbargoed: !!poll.resultsEmbargoed,
       file: `polls/${filename}`
     });
