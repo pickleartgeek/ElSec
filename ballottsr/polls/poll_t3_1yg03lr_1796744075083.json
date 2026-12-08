@@ -20,7 +20,7 @@
         [
           "Yes(Democrat)",
           4,
-          44.44,
+          40,
           ""
         ],
         [
@@ -37,8 +37,8 @@
         ],
         [
           "No(Democrat)",
-          3,
-          33.33,
+          4,
+          40,
           ""
         ],
         [
@@ -50,13 +50,13 @@
         [
           "No(Republican)",
           2,
-          22.22,
+          20,
           ""
         ],
         [],
         [
           "Total ballots cast",
-          9
+          10
         ],
         [
           "Method",
@@ -83,6 +83,23 @@
           "No(Republican) Votes",
           "No(Republican) %",
           "Winner"
+        ],
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          100,
+          0,
+          0,
+          0,
+          0,
+          "No(Democrat)"
         ],
         [
           5,
