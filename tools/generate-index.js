@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const DATA_DIR = path.resolve(__dirname, '../ElSec/ballottsr');
+const DATA_DIR = path.resolve(__dirname, '../ballottsr');
 const POLLS_DIR = path.join(DATA_DIR, 'polls');
 const INDEX_FILE = path.join(DATA_DIR, 'index.json');
 
