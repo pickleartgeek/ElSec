@@ -1,13 +1,13 @@
 Overall Results
 Option,Votes,Vote Share %,Winner
-Yes(Democrat),4,23.53,
+Yes(Democrat),4,22.22,
 Yes(Independent),0,0,
 Yes(Republican),0,0,
-No(Democrat),10,58.82,
-No(Independent),1,5.88,
-No(Republican),2,11.76,
+No(Democrat),11,61.11,
+No(Independent),1,5.56,
+No(Republican),2,11.11,
 
-Total ballots cast,17
+Total ballots cast,18
 Method,FPTP
 
 By Group
@@ -17,5 +17,5 @@ Group,Ballots Cast,Yes(Democrat) Votes,Yes(Democrat) %,Yes(Independent) Votes,Ye
 5,3,1,33.33,0,0,0,0,0,0,1,33.33,1,33.33,
 6,2,2,100,0,0,0,0,0,0,0,0,0,0,Yes(Democrat)
 7,1,0,0,0,0,0,0,0,0,0,0,1,100,No(Republican)
-8,6,0,0,0,0,0,0,6,100,0,0,0,0,No(Democrat)
+8,7,0,0,0,0,0,0,7,100,0,0,0,0,No(Democrat)
 9,1,1,100,0,0,0,0,0,0,0,0,0,0,Yes(Democrat)
