@@ -3,7 +3,7 @@ Option,Votes,Vote Share %,Winner
 Yes(Democrat),4,16.67,
 Yes(Independent),0,0,
 Yes(Republican),0,0,
-No(Democrat),15,62.5,
+No(Democrat),15,62.5,Winner
 No(Independent),3,12.5,
 No(Republican),2,8.33,
 
