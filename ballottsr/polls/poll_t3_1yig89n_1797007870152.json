@@ -1,0 +1,339 @@
+{
+  "poll": {
+    "id": "poll_t3_1yig89n_1797007870152",
+    "title": "December 2026 Class 2 Mod Election",
+    "method": "rcv",
+    "status": "open",
+    "createdBy": "PickleArtGeek",
+    "official": true
+  },
+  "tables": [
+    {
+      "name": "Overall Results",
+      "rows": [
+        [
+          "Option",
+          "Votes",
+          "Vote Share %",
+          "Winner"
+        ],
+        [
+          "u/Disguised_VW_Beetle — Beetle's Spinroom",
+          1,
+          20,
+          ""
+        ],
+        [
+          "u/iowa-orangejuice — Unaffiliated",
+          1,
+          20,
+          ""
+        ],
+        [
+          "u/gunsmokexeon — Advertising Dianaland Party",
+          0,
+          0,
+          ""
+        ],
+        [
+          "u/Filipinowonderer2442 — The Spinner Party",
+          2,
+          40,
+          ""
+        ],
+        [
+          "u/Max_flares — Montana Independence Party",
+          1,
+          20,
+          ""
+        ],
+        [],
+        [
+          "Total ballots cast",
+          5
+        ],
+        [
+          "Method",
+          "RCV"
+        ]
+      ]
+    },
+    {
+      "name": "By Group",
+      "rows": [
+        [
+          "Group",
+          "Ballots Cast",
+          "u/Disguised_VW_Beetle — Beetle's Spinroom Votes",
+          "u/Disguised_VW_Beetle — Beetle's Spinroom %",
+          "u/iowa-orangejuice — Unaffiliated Votes",
+          "u/iowa-orangejuice — Unaffiliated %",
+          "u/gunsmokexeon — Advertising Dianaland Party Votes",
+          "u/gunsmokexeon — Advertising Dianaland Party %",
+          "u/Filipinowonderer2442 — The Spinner Party Votes",
+          "u/Filipinowonderer2442 — The Spinner Party %",
+          "u/Max_flares — Montana Independence Party Votes",
+          "u/Max_flares — Montana Independence Party %",
+          "Winner"
+        ],
+        [
+          4,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          100,
+          "u/Max_flares — Montana Independence Party"
+        ],
+        [
+          6,
+          2,
+          1,
+          50,
+          0,
+          0,
+          0,
+          0,
+          1,
+          50,
+          0,
+          0,
+          ""
+        ],
+        [
+          7,
+          2,
+          0,
+          0,
+          1,
+          50,
+          0,
+          0,
+          1,
+          50,
+          0,
+          0,
+          ""
+        ]
+      ]
+    },
+    {
+      "name": "Propositions",
+      "rows": [
+        [
+          "Proposition",
+          "Name",
+          "Author",
+          "Choice",
+          "Votes",
+          "Vote %",
+          "Total Votes"
+        ],
+        [
+          "63",
+          "The People's Veto Override Amendment",
+          "u/practicalpurpose",
+          "Yes",
+          3,
+          60,
+          5
+        ],
+        [
+          "63",
+          "The People's Veto Override Amendment",
+          "u/practicalpurpose",
+          "No",
+          2,
+          40,
+          5
+        ],
+        [
+          "65",
+          "The Egg Prop (Meme)",
+          "u/iowa-orangejuice",
+          "Yes",
+          4,
+          80,
+          5
+        ],
+        [
+          "65",
+          "The Egg Prop (Meme)",
+          "u/iowa-orangejuice",
+          "No",
+          1,
+          20,
+          5
+        ],
+        [
+          "66",
+          "The Candidate Identification Act (CIA)",
+          "u/JungleJumpersfan",
+          "Yes",
+          3,
+          60,
+          5
+        ],
+        [
+          "66",
+          "The Candidate Identification Act (CIA)",
+          "u/JungleJumpersfan",
+          "No",
+          2,
+          40,
+          5
+        ],
+        [
+          "67",
+          "BCConservative State Religion Act (Meme)",
+          "u/Nazibol1234",
+          "Yes",
+          1,
+          20,
+          5
+        ],
+        [
+          "67",
+          "BCConservative State Religion Act (Meme)",
+          "u/Nazibol1234",
+          "No",
+          4,
+          80,
+          5
+        ],
+        [
+          "68",
+          "International Mock Elections Proposal",
+          "u/eireannleft",
+          "Yes",
+          3,
+          60,
+          5
+        ],
+        [
+          "68",
+          "International Mock Elections Proposal",
+          "u/eireannleft",
+          "No",
+          2,
+          40,
+          5
+        ],
+        [
+          "69",
+          "National Anthem Recognition",
+          "u/Worth-Cupcake-1714",
+          "Yes",
+          3,
+          60,
+          5
+        ],
+        [
+          "69",
+          "National Anthem Recognition",
+          "u/Worth-Cupcake-1714",
+          "No",
+          2,
+          40,
+          5
+        ],
+        [
+          "70",
+          "Coin Toss Amendment",
+          "u/practicalpurpose",
+          "Yes",
+          1,
+          20,
+          5
+        ],
+        [
+          "70",
+          "Coin Toss Amendment",
+          "u/practicalpurpose",
+          "No",
+          4,
+          80,
+          5
+        ],
+        [
+          "71",
+          "Reforming Our Elections Act",
+          "u/PickleArtGeek",
+          "Yes",
+          1,
+          20,
+          5
+        ],
+        [
+          "71",
+          "Reforming Our Elections Act",
+          "u/PickleArtGeek",
+          "No",
+          4,
+          80,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "Exit Poll",
+      "rows": [
+        [
+          "Exit Poll Option",
+          "Responses",
+          "Share %"
+        ],
+        [
+          "United States – Northeast",
+          0,
+          0
+        ],
+        [
+          "United States – Midwest",
+          1,
+          20
+        ],
+        [
+          "United States – South",
+          0,
+          0
+        ],
+        [
+          "United States – West",
+          2,
+          40
+        ],
+        [
+          "Canada",
+          0,
+          0
+        ],
+        [
+          "Europe",
+          1,
+          20
+        ],
+        [
+          "Other",
+          1,
+          20
+        ],
+        [],
+        [
+          "Question",
+          "Which region of the world are you primarily from?"
+        ],
+        [
+          "Total responses",
+          5
+        ]
+      ]
+    }
+  ]
+}
