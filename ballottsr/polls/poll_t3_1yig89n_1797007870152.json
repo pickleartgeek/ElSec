@@ -20,37 +20,37 @@
         [
           "u/Disguised_VW_Beetle — Beetle's Spinroom",
           3,
-          21.43,
+          18.75,
           ""
         ],
         [
           "u/iowa-orangejuice — Unaffiliated",
-          2,
-          14.29,
+          3,
+          18.75,
           ""
         ],
         [
           "u/gunsmokexeon — Advertising Dianaland Party",
           1,
-          7.14,
+          6.25,
           ""
         ],
         [
           "u/Filipinowonderer2442 — The Spinner Party",
-          6,
-          42.86,
+          7,
+          43.75,
           ""
         ],
         [
           "u/Max_flares — Montana Independence Party",
           2,
-          14.29,
+          12.5,
           ""
         ],
         [],
         [
           "Total ballots cast",
-          14
+          16
         ],
         [
           "Method",
@@ -108,14 +108,14 @@
         ],
         [
           5,
-          2,
+          3,
           0,
           0,
           0,
           0,
           0,
           0,
-          2,
+          3,
           100,
           0,
           0,
@@ -138,18 +138,18 @@
         ],
         [
           7,
+          3,
+          0,
+          0,
           2,
+          66.67,
           0,
           0,
           1,
-          50,
+          33.33,
           0,
           0,
-          1,
-          50,
-          0,
-          0,
-          ""
+          "u/iowa-orangejuice — Unaffiliated"
         ],
         [
           8,
@@ -200,45 +200,45 @@
           "The People's Veto Override Amendment",
           "u/practicalpurpose",
           "Yes",
-          10,
-          83.33,
-          12
+          11,
+          78.57,
+          14
         ],
         [
           "63",
           "The People's Veto Override Amendment",
           "u/practicalpurpose",
           "No",
-          2,
-          16.67,
-          12
-        ],
-        [
-          "65",
-          "The Egg Prop (Meme)",
-          "u/iowa-orangejuice",
-          "Yes",
-          9,
-          75,
-          12
-        ],
-        [
-          "65",
-          "The Egg Prop (Meme)",
-          "u/iowa-orangejuice",
-          "No",
           3,
-          25,
-          12
+          21.43,
+          14
         ],
         [
-          "66",
-          "The Candidate Identification Act (CIA)",
-          "u/JungleJumpersfan",
+          "65",
+          "The Egg Prop (Meme)",
+          "u/iowa-orangejuice",
           "Yes",
           10,
-          76.92,
-          13
+          71.43,
+          14
+        ],
+        [
+          "65",
+          "The Egg Prop (Meme)",
+          "u/iowa-orangejuice",
+          "No",
+          4,
+          28.57,
+          14
+        ],
+        [
+          "66",
+          "The Candidate Identification Act (CIA)",
+          "u/JungleJumpersfan",
+          "Yes",
+          12,
+          80,
+          15
         ],
         [
           "66",
@@ -246,8 +246,8 @@
           "u/JungleJumpersfan",
           "No",
           3,
-          23.08,
-          13
+          20,
+          15
         ],
         [
           "67",
@@ -255,26 +255,26 @@
           "u/Nazibol1234",
           "Yes",
           4,
-          30.77,
-          13
+          26.67,
+          15
         ],
         [
           "67",
           "BCConservative State Religion Act (Meme)",
           "u/Nazibol1234",
           "No",
-          9,
-          69.23,
-          13
+          11,
+          73.33,
+          15
         ],
         [
           "68",
           "International Mock Elections Proposal",
           "u/eireannleft",
           "Yes",
-          9,
-          69.23,
-          13
+          11,
+          73.33,
+          15
         ],
         [
           "68",
@@ -282,62 +282,62 @@
           "u/eireannleft",
           "No",
           4,
-          30.77,
-          13
+          26.67,
+          15
         ],
         [
           "69",
           "National Anthem Recognition",
           "u/Worth-Cupcake-1714",
           "Yes",
-          9,
-          75,
-          12
+          10,
+          71.43,
+          14
         ],
         [
           "69",
           "National Anthem Recognition",
           "u/Worth-Cupcake-1714",
           "No",
-          3,
-          25,
-          12
-        ],
-        [
-          "70",
-          "Coin Toss Amendment",
-          "u/practicalpurpose",
-          "Yes",
           4,
-          30.77,
-          13
+          28.57,
+          14
         ],
         [
           "70",
           "Coin Toss Amendment",
           "u/practicalpurpose",
-          "No",
-          9,
-          69.23,
-          13
-        ],
-        [
-          "71",
-          "Reforming Our Elections Act",
-          "u/PickleArtGeek",
           "Yes",
-          5,
-          45.45,
-          11
-        ],
-        [
-          "71",
-          "Reforming Our Elections Act",
-          "u/PickleArtGeek",
-          "No",
           6,
-          54.55,
-          11
+          40,
+          15
+        ],
+        [
+          "70",
+          "Coin Toss Amendment",
+          "u/practicalpurpose",
+          "No",
+          9,
+          60,
+          15
+        ],
+        [
+          "71",
+          "Reforming Our Elections Act",
+          "u/PickleArtGeek",
+          "Yes",
+          6,
+          46.15,
+          13
+        ],
+        [
+          "71",
+          "Reforming Our Elections Act",
+          "u/PickleArtGeek",
+          "No",
+          7,
+          53.85,
+          13
         ]
       ]
     },
