@@ -26,13 +26,13 @@
         [
           "Disguised VW Beetle",
           3,
-          33.33,
+          30,
           ""
         ],
         [
           "iowa-orangejuice",
-          4,
-          44.44,
+          5,
+          50,
           ""
         ],
         [
@@ -44,13 +44,13 @@
         [
           "gunsmokexeon",
           2,
-          22.22,
+          20,
           ""
         ],
         [],
         [
           "Total ballots cast",
-          9
+          10
         ],
         [
           "Method",
@@ -90,6 +90,21 @@
           0,
           0,
           "Disguised VW Beetle"
+        ],
+        [
+          4,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          100,
+          0,
+          0,
+          0,
+          0,
+          "iowa-orangejuice"
         ],
         [
           5,
