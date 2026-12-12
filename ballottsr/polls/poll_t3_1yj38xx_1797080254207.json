@@ -25,14 +25,14 @@
         ],
         [
           "Disguised VW Beetle",
-          0,
-          0,
+          1,
+          25,
           ""
         ],
         [
           "iowa-orangejuice",
-          0,
-          0,
+          1,
+          25,
           ""
         ],
         [
@@ -43,14 +43,14 @@
         ],
         [
           "gunsmokexeon",
-          1,
-          100,
+          2,
+          50,
           ""
         ],
         [],
         [
           "Total ballots cast",
-          1
+          4
         ],
         [
           "Method",
@@ -75,6 +75,51 @@
           "gunsmokexeon Votes",
           "gunsmokexeon %",
           "Winner"
+        ],
+        [
+          2,
+          1,
+          0,
+          0,
+          1,
+          100,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          "Disguised VW Beetle"
+        ],
+        [
+          5,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          100,
+          0,
+          0,
+          0,
+          0,
+          "iowa-orangejuice"
+        ],
+        [
+          6,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          100,
+          "gunsmokexeon"
         ],
         [
           7,
