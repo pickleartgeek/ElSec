@@ -3,7 +3,7 @@
     "id": "poll_t3_1yj38xx_1797080254207",
     "title": "Who did you rank 2nd in the Moderator 2 Elections?",
     "method": "fptp",
-    "status": "open",
+    "status": "closed",
     "createdBy": "Filipinowonderer2442",
     "official": false
   },
@@ -33,7 +33,7 @@
           "iowa-orangejuice",
           6,
           46.15,
-          ""
+          "Winner"
         ],
         [
           "MaxFlares",
